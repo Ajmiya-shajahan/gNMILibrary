@@ -1,0 +1,48 @@
+{
+    "hostName": [
+      "/restconf/data/openconfig-system:system/config/hostname",
+      "/restconf/data/cisco-system:system/hostname"
+    ],
+    "domainName": [
+      "/restconf/data/openconfig-system:system/state/domain-name"
+    ],
+    "loginBanner": [
+      "/restconf/data/openconfig-system:system/state/login-banner"
+    ],
+    "motdBanner": [
+      "/restconf/data/openconfig-system:system/state/motd-banner"
+    ],
+    "currentDateAndTime": [
+      "/restconf/data/openconfig-system:system/state/current-datetime"
+    ],
+    "upTime": [
+      "/restconf/data/openconfig-system:system/state/up-time"
+    ],
+    "bootTime": [
+      "/restconf/data/openconfig-system:system/state/boot-time"
+    ],
+    "softwareVersion": [
+      "/restconf/data/openconfig-system:system/state/software-version"
+    ],
+    "lastConfigurationTime": [
+      "/restconf/data/openconfig-system:system/state/last-configuration-timestamp"
+    ],
+    "mountPoint": [
+      "/restconf/data/openconfig-system:system/mount-points/mount-point"
+    ],
+    "clock": [
+      "/restconf/data/openconfig-system:system/clock"
+    ],
+    "macAddr": [
+      "/restconf/data/openconfig-system:system/mac-address"
+    ],
+    "memory": [
+      "/restconf/data/openconfig-system:system/memory"
+    ],
+    "mfgName": [
+      "/restconf/data/components/component/state/mfg-name"
+    ],
+    "mfgDate": [
+      "/restconf/data/components/component/state/mfg-date"
+    ]
+  }
